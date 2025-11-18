@@ -3,6 +3,9 @@
 Used Car Price Prediction System using Artificial Neural Networks. Developed a full data pipeline including preprocessing, model training, and deployment via Streamlit. Technologies: Python, TensorFlow, Scikit-learn, Streamlit.
 A deep learning project that predicts the price of a used car based on its specifications like brand, year, mileage, engine power, and fuel type.
 
+![App Layout](/app(1).png?raw=true "Optional Title")
+
+![Predicted Price](/app(2).png?raw=true "Optional Title")
 ##  Project Structure
 - `notebooks/` → Model training notebook
 - `src/` → Main app which includes Preprocessing, model creation, and prediction scripts
