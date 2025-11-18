@@ -28,27 +28,17 @@ pip install -r requirements.txt
 streamlit run src/app.py
 ```
 
-## Data Description
-### Numerical Features
+## Data Features
+- year - year the car was made
+- selling_price - price in rupees
+- km_driven - distance the car has driven in total
+- seller_type - individual, dealer, trusted dealer
+- transmission - automatic or manual
+- owner - test drive car, 1st, 2nd, 3rd or 4th owner
+- mileage(km/ltr/kg) - fuel consumption
+- engine - capacity in cc
+- max_power - horsepower
+- seats - no of seats
+- brand - brand of the car
+- fuel - cng, diesel, lpg, petrol
 
-These features were scaled using MinMaxScaler (0–1) to stabilize training and improve convergence.
-
-Feature	Description	Preprocessing
-- mileage	Fuel efficiency of the vehicle (km/litre or km/kg)	Scaled (MinMax)
-- price (target)	Selling price of the car	Scaled separately with MinMax
-- horsepower	Extracted HP value from engine text (e.g., “200 hp”)	Extracted using regex + scaled
-- engine_capacity	Engine displacement in liters (e.g., 2.0, 3.5)	Extracted via regex + scaled
-- car_age	Age of the car derived from manufacturing year	Computed + scaled
-
-### Categorical Features
-All categorical features were encoded using One-Hot Encoding with pandas.get_dummies(drop_first=True) to avoid multicollinearity.
-
-Feature	Type	Description	Encoding
-- brand	Categorical	First word extracted from the car name column (e.g., Toyota, BMW)	One-Hot
-- fuel_type	Categorical	One of: Petrol, Diesel, CNG, LPG	, One-Hot
-- transmission	Categorical	Manual / Automatic	One-Hot
-- seller_type	Categorical	Dealer / Individual / Trustmark	One-Hot
-- Engine Feature Extraction (Regex-Based)
-
-
-Output variable (price) was scaled but inverse-transformed during evaluation.
